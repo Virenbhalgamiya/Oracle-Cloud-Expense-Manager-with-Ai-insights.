@@ -1,4 +1,4 @@
-# OracleCloud Expense Manager
+# Expense Manager
 
 A full-stack SaaS expense management application with integrated AI insights using the Groq API.
 
